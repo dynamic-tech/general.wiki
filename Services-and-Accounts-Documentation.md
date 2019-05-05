@@ -10,7 +10,7 @@ Primary mode of login for all services: LOGIN WITH GOOGLE - *NO PASSWORDS*
 
 Currently setup services:
 
-Github - Project/Documentation Tracking (admin, ops) 
+Github - Project/Documentation Tracking (admin, ops)  
 Docker - Project images (admin, ops)   
 Hubspot - Customer Relations/Marketing (admin, ops)  
 Canva - Media/Graphics (admin)  
