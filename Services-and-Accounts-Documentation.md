@@ -10,14 +10,14 @@ Primary mode of login for all services: LOGIN WITH GOOGLE - *NO PASSWORDS*
 
 Currently setup services:
 
-Github - Project/Documentation Tracking (admin, ops)  
+Github - Project/Documentation Tracking (admin, ops) 
+Docker - Project images (admin, ops)   
 Hubspot - Customer Relations/Marketing (admin, ops)  
 Canva - Media/Graphics (admin)  
 Homebase - Time tracking/Onboarding (admin, ops)  
 Wave - Accounting (admin)  
 Google - Emails/Authentication (admin, ops, fiverr, marie)  
-Google Voice - Free phone number (ops)  
-TextNow - Free validation phone number (ops)  
+TextNow - Free phone number (ops)  
 Slack - Communication/Collaboration (admin)  
 Fiverr - Incoming Work (fiverr)  
 Carrd - Web hosting (admin) - *ONLY PASSWORD BASED ACCOUNT*  
